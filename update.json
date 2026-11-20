@@ -1,7 +1,7 @@
 {
-    "version": "3.3.19",
-    "windows_url": "https://github.com/jpgdrugs/linkedin-outreach-updates/releases/download/v3.3.19/LinkedInOutreachSetup-Windows-3.3.19.exe",
+    "version": "3.3.20",
+    "windows_url": "https://github.com/jpgdrugs/linkedin-outreach-updates/releases/download/v3.3.20/LinkedInOutreachSetup-Windows-3.3.20.exe",
     "mac_url": "",
-    "notes": "Inbox CRM: Die Chrome-Erweiterung \"Inbox CRM\" ist jetzt im Chrome Web Store. Im Bereich Konversationen gibt es dafür einen Knopf \"Inbox CRM installieren\".\nProfilbilder im CRM werden jetzt auf deinem Computer gespeichert und bleiben sichtbar, auch wenn LinkedIn den Bildlink nach einigen Wochen ungültig macht. Fehlt ein Bild, stehen die Initialen da statt eines kaputten Bildes.",
+    "notes": "Fehlerbehebung: Beim Scan im Modus \"Kontakte\" konnte die App bei sehr vielen LinkedIn-Kontakten hängen bleiben, weil sie durch die ganze Kontaktliste gescrollt hat. Der Scan hört jetzt rechtzeitig auf, sobald keine neuen Kontakte mehr kommen, und bleibt nicht mehr stehen.",
     "required": false
 }
