@@ -1,7 +1,7 @@
 {
-    "version": "3.3.20",
-    "windows_url": "https://github.com/jpgdrugs/linkedin-outreach-updates/releases/download/v3.3.20/LinkedInOutreachSetup-Windows-3.3.20.exe",
+    "version": "3.3.21",
+    "windows_url": "https://github.com/jpgdrugs/linkedin-outreach-updates/releases/download/v3.3.21/LinkedInOutreachSetup-Windows-3.3.21.exe",
     "mac_url": "",
-    "notes": "Fehlerbehebung: Beim Scan im Modus \"Kontakte\" konnte die App bei sehr vielen LinkedIn-Kontakten hängen bleiben, weil sie durch die ganze Kontaktliste gescrollt hat. Der Scan hört jetzt rechtzeitig auf, sobald keine neuen Kontakte mehr kommen, und bleibt nicht mehr stehen.",
+    "notes": "Fehlerbehebungen:\n- InMails: Die App wartet auf der Sales-Navigator-Seite jetzt, bis der Nachricht-Knopf geladen ist, und lädt die Seite bei Bedarf einmal neu. Vorher brach das Senden ab, wenn die Seite langsam lud.\n- Tageslimits: Zurückziehen und Vernetzungsanfragen werden jetzt nach Ortszeit gezählt. Kurz nach Mitternacht wurde bisher doppelt zurückgezogen.\n- Konversationen (Inbox CRM): Vom Tool angeschriebene Personen werden zuverlässiger ihrem Chat zugeordnet. Einträge ohne Chat öffnen per Klick die Person auf LinkedIn.\n- Follow-ups: Eine Nachricht, die in mehreren kurzen Teilen geschickt wurde, zählt als eine Nachricht. Die nächste ist dann Follow-up 2.",
     "required": false
 }
