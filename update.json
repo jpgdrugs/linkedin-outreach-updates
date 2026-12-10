@@ -1,7 +1,7 @@
 {
-    "version": "3.3.21",
-    "windows_url": "https://github.com/jpgdrugs/linkedin-outreach-updates/releases/download/v3.3.21/LinkedInOutreachSetup-Windows-3.3.21.exe",
+    "version": "3.3.22",
+    "windows_url": "https://github.com/jpgdrugs/linkedin-outreach-updates/releases/download/v3.3.22/LinkedInOutreachSetup-Windows-3.3.22.exe",
     "mac_url": "",
-    "notes": "Fehlerbehebungen:\n- InMails: Die App wartet auf der Sales-Navigator-Seite jetzt, bis der Nachricht-Knopf geladen ist, und lädt die Seite bei Bedarf einmal neu. Vorher brach das Senden ab, wenn die Seite langsam lud.\n- Tageslimits: Zurückziehen und Vernetzungsanfragen werden jetzt nach Ortszeit gezählt. Kurz nach Mitternacht wurde bisher doppelt zurückgezogen.\n- Konversationen (Inbox CRM): Vom Tool angeschriebene Personen werden zuverlässiger ihrem Chat zugeordnet. Einträge ohne Chat öffnen per Klick die Person auf LinkedIn.\n- Follow-ups: Eine Nachricht, die in mehreren kurzen Teilen geschickt wurde, zählt als eine Nachricht. Die nächste ist dann Follow-up 2.",
+    "notes": "Neu:\n- Team-Abgleich (Einstellungen): Mehrere Accounts lassen sich per 4-stelligem Code zu einem Team verbinden, bis zu 5 Accounts. Hat ein Account einer Person eine Nachricht oder InMail geschickt, schreiben die anderen sie im eingestellten Zeitraum nicht an. Den Zeitraum stellen Sie mit Plus und Minus in Monaten ein, Standard sind 3 Monate. Kontaktanfragen zählen nicht. Übertragen werden nur verschlüsselte Kennungen, keine Namen oder Texte.\n\nFehlerbehebungen:\n- Follow-ups: Eine sehr kurze eigene Vorlage (zum Beispiel nur ein Emoji) wird jetzt wörtlich vorgeschlagen. Ein unbearbeiteter Vorschlag einer früheren Stufe wird durch einen passenden ersetzt.\n- Datenschutzerklärung um den Team-Abgleich ergänzt.",
     "required": false
 }
