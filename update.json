@@ -1,7 +1,7 @@
 {
-    "version": "3.3.22",
-    "windows_url": "https://github.com/jpgdrugs/linkedin-outreach-updates/releases/download/v3.3.22/LinkedInOutreachSetup-Windows-3.3.22.exe",
+    "version": "3.3.23",
+    "windows_url": "https://github.com/jpgdrugs/linkedin-outreach-updates/releases/download/v3.3.23/LinkedInOutreachSetup-Windows-3.3.23.exe",
     "mac_url": "",
-    "notes": "Neu:\n- Team-Abgleich (Einstellungen): Mehrere Accounts lassen sich per 4-stelligem Code zu einem Team verbinden, bis zu 5 Accounts. Hat ein Account einer Person eine Nachricht oder InMail geschickt, schreiben die anderen sie im eingestellten Zeitraum nicht an. Den Zeitraum stellen Sie mit Plus und Minus in Monaten ein, Standard sind 3 Monate. Kontaktanfragen zählen nicht. Übertragen werden nur verschlüsselte Kennungen, keine Namen oder Texte.\n\nFehlerbehebungen:\n- Follow-ups: Eine sehr kurze eigene Vorlage (zum Beispiel nur ein Emoji) wird jetzt wörtlich vorgeschlagen. Ein unbearbeiteter Vorschlag einer früheren Stufe wird durch einen passenden ersetzt.\n- Datenschutzerklärung um den Team-Abgleich ergänzt.",
+    "notes": "Fehlerbehebungen:\n- Profilnamen: Hatten Sie auf LinkedIn ungelesene Benachrichtigungen, stand deren Anzahl vor dem Namen (zum Beispiel \"(9) Max Muster\") und die Nachricht begann mit \"Servus (9),\". Die Zahl wird jetzt entfernt, bereits gespeicherte Kontakte werden beim Start automatisch korrigiert.",
     "required": false
 }
