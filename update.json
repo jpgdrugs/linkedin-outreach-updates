@@ -1,7 +1,7 @@
 {
-    "version": "3.3.23",
-    "windows_url": "https://github.com/jpgdrugs/linkedin-outreach-updates/releases/download/v3.3.23/LinkedInOutreachSetup-Windows-3.3.23.exe",
+    "version": "3.3.24",
+    "windows_url": "https://github.com/jpgdrugs/linkedin-outreach-updates/releases/download/v3.3.24/LinkedInOutreachSetup-Windows-3.3.24.exe",
     "mac_url": "",
-    "notes": "Fehlerbehebungen:\n- Profilnamen: Hatten Sie auf LinkedIn ungelesene Benachrichtigungen, stand deren Anzahl vor dem Namen (zum Beispiel \"(9) Max Muster\") und die Nachricht begann mit \"Servus (9),\". Die Zahl wird jetzt entfernt, bereits gespeicherte Kontakte werden beim Start automatisch korrigiert.",
+    "notes": "Fehlerbehebungen:\n- Einstellungen: Wurde die App genau beim Speichern beendet (Absturz, Ausschalten), konnte die Einstellungsdatei beschädigt werden. Danach waren alle Einstellungen und der Lizenzschlüssel weg. Die App speichert jetzt absturzsicher, legt automatisch eine Sicherung an und stellt beschädigte Einstellungen beim Start daraus wieder her.",
     "required": false
 }
