@@ -1,7 +1,7 @@
 {
-    "version": "3.3.27",
-    "windows_url": "https://github.com/jpgdrugs/linkedin-outreach-updates/releases/download/v3.3.27/LinkedInOutreachSetup-Windows-3.3.27.exe",
+    "version": "3.3.28",
+    "windows_url": "https://github.com/jpgdrugs/linkedin-outreach-updates/releases/download/v3.3.28/LinkedInOutreachSetup-Windows-3.3.28.exe",
     "mac_url": "",
-    "notes": "Verbesserungen:\n- Nachrichten im neuen Schreibstil erzählen den Lebenslauf der Person nicht mehr nach und zitieren keine Sätze von der Website. Solche Entwürfe schreibt die App automatisch neu.\n- Die App prüft jetzt auch, ob in der Nachricht etwas über Sie selbst steht, das nicht aus Ihren Angaben stammt, zum Beispiel erfundene Erlebnisse oder Bekanntschaften.\n\nFehlerbehebungen:\n- Die Prüfung kennt jetzt auch Info-Text, Überschrift und Standort aus dem Profil. Echte Angaben daraus werden nicht mehr als erfunden beanstandet.\n- Kommt bei der Prüfung keine Antwort, wird sie einmal wiederholt.",
+    "notes": "Verbesserungen:\n- Vernetzen im Sales Navigator ist schneller: Personen, die LinkedIn gesperrt hat (nur \"Profil anzeigen\" statt \"Speichern\"), werden sofort übersprungen. Bisher hat die App bei jeder davon geklickt und bis zu eine Minute gewartet.\n- Gesperrte Personen gelten nicht als erledigt. Schaltet LinkedIn sie später frei, bekommen sie ganz normal eine Anfrage.",
     "required": false
 }
